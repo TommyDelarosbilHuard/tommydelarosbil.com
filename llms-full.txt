@@ -1,6 +1,6 @@
 # Tommy Delarosbil
 
-> Product Designer · Toronto, Ontario, Canada. Product designer, 15+ years. AI agents people use, design systems AI can follow, prototypes in code. Case studies from Cedar, LANDR, Groupe Dynamite.
+> Product Designer · Toronto, Ontario, Canada. Product designer, 15+ years. AI agents people use, design systems AI can follow, prototypes in code. Case studies from Cedar and LANDR.
 
 I design where intelligence shows up. Product Designer & Leader. Craft, Systems & AI-Native.
 
@@ -19,14 +19,12 @@ Product designer for 15+ years across music, commerce, hospitality, insurance an
 - We stopped making chat the destination (Shipped, white-label, password on request): Live chat testing showed operators liked the intelligence, not the chat. The team deprecated chat and brought intelligence into the work instead.
 - [From 20% task success to 80%](https://www.tommydelarosbil.com/work/mastering-revisions/): LANDR · 2021 · Senior Product Designer · ~3 weeks. Pros churned because LANDR's mastering gave them almost no control. After seven interviews with churned Pros, I designed a separate revision tool that asks plain questions, instead of complicating Mastering with technical jargon. One failed test and one extra week later: 80% task success and $147K in incremental revenue.
 - [The wait became the product](https://www.tommydelarosbil.com/work/waitzine/): LANDR · 2020 · Senior Product Designer · ~2 weeks. 51% of new users left before hearing their first master. Making mastering faster would take months for under 5%, so I redesigned the wait instead: a progress bar built for perception, and a magazine to learn in the meantime. +79% songs mastered and $493K in incremental revenue.
-- [A new checkout in four weeks, without testing](https://www.tommydelarosbil.com/work/payment-gateway/): Groupe Dynamite · 2024 · Senior Product Designer · 4 weeks. A new payment API in four weeks, no time for user testing, and most leaders expected failure. I refined the design daily with the PM and developers, iterated every screen inside its user flow, and split the release in two to protect conversion. Handed off on time, across two brands.
 - [The table at 45 degrees](https://www.tommydelarosbil.com/work/beer-table/): William J. Walter · 2017 · Independent consultant · 3 hours. A Quebec City sausage shop wanted to sell more beer. Sitting by the door for two hours, I saw people walk straight to the counter and notice the beer only after paying. I turned one table 45 degrees and moved beer around the space. Beer sales rose 15%.
 
 ## Experience
 
 - 2025–26 · Compass Digital, Senior Product Designer · AI Insights > CTO Office: Best contribution and impact hidden for confidentiality. Found ~3M operator hours a year to automate. Built a GPT research workflow: evidence that stays current.
 - 2024–25 · Cedar, Staff Product Designer · Agentic AI: Put the AI agent in the inbox: 81% daily opens, 5% paid.
-- 2022–24 · Groupe Dynamite, Senior Product Designer · Commerce apps: New checkout in four weeks, no testing. On time. Two apps, no direction. Left them one.
 - 2021–22 · Korbit, Lead Product Designer · AI EdTech: AI feedback in a Python IDE, before ChatGPT.
 - 2019–21 · LANDR, Senior Product Designer · Music tech: Turned a two-minute wait into +79% songs mastered, $493K a year. First test failed at 20%. One more week: 80%. $2M+ a year across experiments.
 - 2019–21 · NumériQ / Québecor, Lead UX & UI · Media: Led 5 designers. Design moved into the sprints.
@@ -434,118 +432,6 @@ Credits: Research, concept, interaction, UI, specs. With analytics, engineering,
 Limits: Prototype testing was skipped under leadership pressure. Marketing owned the content, later added counterintuitive CTAs to every slide. Noticed the change after I left.
 
 One honest line: I'd have fought harder to test before launch. The off switch fixed something testing would have caught.
-
----
-
-## A new checkout in four weeks, without testing
-
-https://www.tommydelarosbil.com/work/payment-gateway/
-
-Groupe Dynamite · 2024 · Senior Product Designer · 4 weeks · Shipped · Qualitative
-
-A new payment API in four weeks, no time for user testing, and most leaders expected failure. I refined the design daily with the PM and developers, iterated every screen inside its user flow, and split the release in two to protect conversion. Handed off on time, across two brands.
-
-### Short version
-
-#### Context · Four weeks, a new payment API, no time to test.
-
-The CTO gave my product team an urgent project: refactor the payment gateway of both native apps, Dynamite and Garage, around a new third-party API. Four weeks to prepare development, no time for user testing, and most leaders expected it to fail.
-
-#### Decide daily · Without testing, every detail was argued.
-
-I asked for daily refinements with the PM and developers, trading usability against back-end limits screen by screen. Baymard research, usability heuristics and the web team's experience stood in for the tests we couldn't run.
-
-#### Two days in · Past work wasn't going to carry us.
-
-I started from mid-fidelity wireframes and stakeholder feedback gathered a year earlier. Two days in, it was clear we wouldn't make it. I went straight to high fidelity and put the screens inside the user flows so everyone could follow to protect the date.
-
-#### Release · Two releases instead of one.
-
-Release 1 integrated the API without hurting usability or conversion. The trade-off was an inconsistent visual language across the flow. Release 2 filled the gaps. Side-by-side rows of the current app, Release 1 and Release 2 let non-product stakeholders see progress instead of remembering it.
-
-#### Specs · One gateway, two brands.
-
-Proactive work helped facilitate visual design. A master button, a master product card, one type system per brand, every state specced for developers. They became the first official tokens and components of the apps' design library.
-
-### Long version
-
-#### Before the gateway · Two apps, no product team.
-
-I was hired to lead the complete redesign of Groupe Dynamite's two native apps. Groupe Dynamite is a Canadian fashion retailer with over 300 stores and two brands, Garage and Dynamite. I did it alone, and the redesign quickly showed problems bigger than the screens: no clear leader at first, siloed teams, no product development process, and a split between short-term conversion and long-term loyalty. App design was treated as surface work.
-
-#### Groundwork · A year of work nobody asked for.
-
-With no product team, I did the groundwork myself. I benchmarked About You, Zara, Adidas, Mango and Ssense, audited the apps against Baymard research and usability heuristics, and ran user interviews. I drew more than 300 exploratory wireframes and wrote 40+ design tactics grounded in behavioural science. I presented the work more than 40 times and tracked every piece of feedback in a table I revisited at each iteration. The new Home and universal UI landed with the CEO, who is notoriously hard to impress.
-
-#### Trust · Slowing down first.
-
-It's tempting to rush design work. I chose alignment meetings, transparent communication and strategy first, and trust became the key result. Stakeholders started to see how design decisions tied to business goals. That trust is what the next project ran on.
-
-#### The ask · "Most leaders expected failure."
-
-Then the CTO assigned an urgent project to my product team: a complete refactor of the payment gateway, because of a new third-party API integration. We had four weeks to prepare development. A back-end-heavy, high-risk change, with no time for user testing. Most leaders expected failure. I embraced the challenge.
-
-#### Goals · Five goals, one deadline.
-
-- Seamlessly adapt the experience to the new API
-- Maintain or improve the conversion rate
-- Align the experience with the latest brand guidelines
-- Deliver the essentials on time, with fast-follow releases for refinements
-- Integrate the new loyalty program
-
-This project wasn't driven by a product or user problem. Through ongoing collaboration, we found the issues the API integration caused, and I kept usability a priority until the PM, the developers, key stakeholders and I reached consensus.
-
-#### Method · Daily refinements instead of tests.
-
-I advised the team to hold daily refinements to align on the trade-offs between usability and back-end constraints. Without user testing, every detail had to be discussed to avoid breaking the experience and causing a conversion disaster. The strategy was simple: think like the consumer, apply usability heuristics, lean on past research and the Baymard Institute, fix known UX issues, and use the web team's expertise.
-
-#### Starting point · Mid-fidelity, on purpose.
-
-A year earlier, low-fidelity wireframes had confused stakeholders, so I started at mid fidelity. I drew two checkout shells: one with a sticky total that shows the points you'll earn, one that makes the order easy to double-check. Address and shipping got clear states, with a green check when information is saved. The Order Placed screen got three options. That screen is the peak of the experience, and the right moment to celebrate rewards or ask for something back.
-
-#### Scope · What we said no to.
-
-I brought ideas worth stealing: Save for later from Lululemon and Amazon, swipe to remove, and my own sketch of a "$15 away from free shipping" bar. After talking it through with the PM and developers, we agreed it would exceed the project's scope.
-
-#### Two days in · Even mid-fidelity was too slow.
-
-Leaning on past work was a good strategy, but two days in, it was clear we wouldn't make it. High-fidelity wireframes became essential. Reviews went faster, confusion dropped, and developers juggling constant context switches could work straight from them.
-
-#### Flows · Screens inside the flows.
-
-One technique I love is putting the wireframes or mockups inside the user flows. Collaborators can follow along, take ownership and bring their best ideas. Stakeholders got a quick recap of what had changed since their last look, so alignment stayed fast and linear and we could move on to the next task.
-
-#### Constraint · The bottom sheet we couldn't change.
-
-The API's payment bottom sheet came almost as-is out of the box, and it sat at the centre of the refactor. We tried redesigning it, but we had to keep changes minimal to meet the deadline. Developer spikes kept reopening the payment step, which took several rounds of design over two weeks.
-
-#### Coverage · Every use case.
-
-We covered returning users with past orders, error handling, and every payment path: Visa, PayPal, Apple Pay, Klarna, gift cards, loyalty points and their combinations. We also covered address validation, billing addresses and the shopping bag.
-
-#### Hand-off · Specs became the system.
-
-Every screen was aligned with the brand teams and specced to the pixel, with auto-layout throughout: spacing, both brands' type systems, a master button, a master product card with eleven parts. The Business Analyst used my documentation to fill Jira. Those tokens and components became the foundation of the design library for every app refactor that followed.
-
-#### Release · Current app, Release 1, Release 2.
-
-To minimise risk, we committed to two releases. The first integrated the API without compromising usability or conversion; the second finished the experience. Non-product stakeholders could compare rows of the current app and both releases side by side, so tracking progress wasn't a memory exercise. Every use-case decision went back to the VP of Product and the apps' business owners.
-
-#### Looking back · Alignment did what testing couldn't.
-
-Over 100 wireframes, 80+ mockups and 25+ user flows were refined, reviewed and handed off in four weeks. The year before made that pace possible: the alignment, the feedback tables, the trust. Leadership isn't about authority. It's influence, earned through consistent, transparent communication. What I still don't know is whether conversion moved. We set out not to break it, and nothing I have says we did.
-
-### Result
-
-- 4 wks To handoff (Fact)
-- 100+ Wireframes, then 80+ mockups and 25+ flows (Fact)
-- On time Delivery (Qualitative)
-
-Credits: Flows, UI, specs, design library. With the CTO, PM, Business Analyst and developers; decisions reviewed with the VP of Product and business owners.
-
-Limits: No user testing. No conversion data recorded after launch. I left before seeing the impact.
-
-One honest line: The goal was to maintain or improve conversion, and I have no data either way, so the claim is that we didn't break it.
 
 ---
 

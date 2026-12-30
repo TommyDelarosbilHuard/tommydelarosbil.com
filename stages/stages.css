@@ -1,4 +1,4 @@
-/* Stages: shared pieces. Each case adds its own sheet (cedar.css, gdi.css, …). */
+/* Stages: shared pieces. Each case adds its own sheet (cedar.css, …). */
 .stg{--e:cubic-bezier(.16,1,.3,1);--e2:cubic-bezier(.65,0,.35,1);isolation:isolate;cursor:default}
 /* a click outside the interactive work opens the case; the phone turns; controls keep their own cursor */
 .stg-world{cursor:pointer}

@@ -4,7 +4,6 @@ import { mountStage } from './core.js';
 
 const LOADERS = {
   'cedar': () => import('./cedar.js'),
-  'payment-gateway': () => import('./gdi.js'),
   'waitzine': () => import('./waitzine-loop.js'),             // the screenshot on a loop (2026-10-18);
   'mastering-revisions': () => import('./revisions-loop.js'),  // waitzine.js and revisions.js are the earlier rebuilds
   'system-first': () => import('./system-first.js'),
